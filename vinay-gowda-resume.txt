@@ -1,0 +1,45 @@
+VINAY GOWDA
+Computer Science Engineering Student | Aspiring Software Developer
+Bengaluru, Karnataka, India
+Email: vinay.gowda@example.com
+
+PROFILE
+Computer Science and Engineering student at REVA University, interested in programming,
+software development, problem-solving, and learning new technologies. Developing skills
+in Java, C, C++, SQL, and database management through coding exercises and academic projects.
+
+EDUCATION
+Bachelor of Engineering - Computer Science and Engineering
+REVA University, Bengaluru | 2025-2029 | Current semester: 3rd
+
+TECHNICAL SKILLS
+Programming: Java, C, C++
+Web: HTML, CSS
+Databases: SQL, MySQL
+Tools: Git, GitHub, VS Code
+Concepts: Object-Oriented Programming
+Currently learning: Data Structures and Algorithms
+
+PROJECTS
+MediMate - Medication Adherence Companion
+Medication management application concept for elderly patients, with prescription scanning,
+medicine reminders, interaction alerts, caregiver notifications, and an accessible dashboard.
+Technologies: Java, Firebase, Android Studio
+
+Java Programming Practice
+Programs exploring object-oriented programming, inheritance, polymorphism, exception handling,
+multithreading, interfaces, and abstract classes.
+
+Hospital Management System
+Database design exercise covering patients, doctors, departments, appointments, prescriptions,
+ER diagrams, and SQL queries.
+
+CAREER GOALS
+Strengthen Java and problem-solving skills, learn data structures and algorithms, build
+real-world projects, and grow a strong software development portfolio.
+
+ONLINE PROFILES
+GitHub: https://github.com/yourusername
+HackerRank: https://www.hackerrank.com/yourusername
+LeetCode: https://leetcode.com/u/yourusername/
+LinkedIn: https://www.linkedin.com/in/yourusername/
